@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    
+    /* Configurações do plano de fundo */
+    background-image: url('img/Gemini_Generated_Image_ywhqbiywhqbiywhq.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+    /* Centraliza o conteúdo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.content-container {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px 50px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: bounce 3s infinite;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+.cta-button {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+    animation: bounce 3s infinite;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+/* Definição da Animação de Bounce */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0); /* Posição normal */
+    }
+    40% {
+        transform: translateY(-10px); /* Salta para cima */
+    }
+    60% {
+        transform: translateY(-5px); /* Salta um pouco menos */
+    }
+}
+
+/* Media Queries para Mobile */
+@media (max-width: 600px) {
+    .content-container {
+        padding: 25px; /* Ajusta o espaçamento interno para telas menores */
+    }
+
+    h1 {
+        font-size: 1.8em; /* Diminui o tamanho do título */
+    }
+
+    p {
+        font-size: 1em; /* Diminui o tamanho do parágrafo */
+    }
+}
